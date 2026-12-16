@@ -1,0 +1,50 @@
+[
+  {
+    "url": "https://apify.com",
+    "element": "a",
+    "anchorText": null,
+    "foundOn": "https://docs.apify.com/platform",
+    "internal": false,
+    "statusCode": 200,
+    "finalUrl": "https://apify.com",
+    "redirected": false,
+    "redirectCount": 0,
+    "error": null,
+    "responseTimeMs": 128,
+    "contentType": "text/html; charset=utf-8",
+    "ok": true,
+    "type": "ok"
+  },
+  {
+    "url": "https://docs.apify.com",
+    "element": "a",
+    "anchorText": null,
+    "foundOn": "https://docs.apify.com/platform",
+    "internal": true,
+    "statusCode": 200,
+    "finalUrl": "https://docs.apify.com",
+    "redirected": false,
+    "redirectCount": 0,
+    "error": null,
+    "responseTimeMs": 5,
+    "contentType": "text/html; charset=utf-8",
+    "ok": true,
+    "type": "ok"
+  },
+  {
+    "url": "https://discord.com/invite/jyEM2PRvMU",
+    "element": "a",
+    "anchorText": null,
+    "foundOn": "https://docs.apify.com/platform",
+    "internal": false,
+    "statusCode": 200,
+    "finalUrl": "https://discord.com/invite/jyEM2PRvMU",
+    "redirected": false,
+    "redirectCount": 0,
+    "error": null,
+    "responseTimeMs": 172,
+    "contentType": "text/html",
+    "ok": true,
+    "type": "ok"
+  }
+]

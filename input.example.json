@@ -1,0 +1,10 @@
+{
+  "startUrls": [
+    "https://docs.apify.com/platform"
+  ],
+  "maxPagesToCrawl": 50,
+  "checkExternal": true,
+  "includeOk": false,
+  "concurrency": 8,
+  "maxResults": 500
+}
